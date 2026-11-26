@@ -1,0 +1,23 @@
+import { Router } from 'express';
+import { healthRouter } from '../modules/health/health.route.js';
+import { stationRouter } from '../modules/station/station.route.js';
+import { trainRouter } from '../modules/train/index.js';
+import { tripRouter } from '../modules/trip/index.js';
+import { bookingRouter } from '../modules/booking/index.js';
+import { paymentRouter } from '../modules/payment/payment.route.js';
+import { operatorRouter } from '../modules/operator/operator.route.js';
+import { userRouter } from '../modules/user/user.route.js';
+import { adminRouter } from '../modules/admin/admin.route.js';
+import { chatRouter } from '../modules/chat/chat.route.js';
+
+export const routes = Router();
+routes.use('/health', healthRouter);
+routes.use('/stations', stationRouter);
+routes.use('/trains', trainRouter);
+routes.use('/trips', tripRouter);
+routes.use('/bookings', bookingRouter);
+routes.use('/payments', paymentRouter);
+routes.use('/operator', operatorRouter);
+routes.use('/users', userRouter);
+routes.use('/admin', adminRouter);
+routes.use('/chat', chatRouter);
